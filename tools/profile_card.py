@@ -39,7 +39,7 @@ ROWS = [
     "Code|Python · Swift · JavaScript",
     "Models|Qwen 3, Llama 3.2 (fine-tuned)",
     "Shipped|4 projects · 3 open online",
-    "Web|kaanyunusemre.com",
+    "Web|biontra.github.io",
 ]
 
 W, H, FS, LH = 740, 340, 16, 22

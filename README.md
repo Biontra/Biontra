@@ -3,7 +3,7 @@
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="docs/media/profile-card-dark.svg">
     <source media="(prefers-color-scheme: light)" srcset="docs/media/profile-card-light.svg">
-    <img src="docs/media/profile-card-dark.svg" alt="kaan@biontra: computer science student in Türkiye who builds small tools that do one real job" width="100%">
+    <img src="docs/media/profile-card-dark.svg" alt="kaan@biontra: computer science student in Türkiye who builds small tools that do one real job" width="560">
   </picture>
 </a>
 </p>

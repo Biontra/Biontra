@@ -23,6 +23,6 @@
 
 - 📅 **[Exam Plan](https://github.com/Biontra/exam-plan)**: tell it your exam dates, it counts down and plans every study day. **56 tests**, no account. [Open the app →](https://exam.kaanyunusemre.com)
 - 🔒 **[Kilit](https://github.com/Biontra/kilit)**: lock your Mac's keyboard and mouse while your AI agent keeps working. **One Swift file**, Touch ID to unlock.
-- 🎬 **[TUTAR Studio](https://github.com/Biontra/tutar-studio)**: ask which video model keeps a character consistent. **12/12 answers right**, 2 fine-tuned models. [Watch the demo →](https://github.com/Biontra/tutar-studio/blob/main/docs/media/studio-demo.mp4)
+- 🎬 **[TUTAR Studio](https://github.com/Biontra/tutar-studio)**: ask which video model keeps a character consistent. **12/12 answers right**, 2 fine-tuned models. [Watch the demo →](https://biontra.github.io/assets/tutar-studio/studio-demo.mp4)
 - 📈 **[Batrenda](https://github.com/Biontra/batrenda-demo)**: research US and Turkish stocks from their own filings. **25 assets**, every number linked to its report. [Open the demo →](https://biontra.github.io/batrenda-demo/)
 - 🧪 **[character-consistency-bench](https://github.com/Biontra/character-consistency-bench)**: the benchmark behind TUTAR. **20 commands, 5 video models.**
